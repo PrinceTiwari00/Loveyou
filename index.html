@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Language of Love</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><text y=%2250%22 font-size=%2252%22>♥</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="window-bar">
+        <div class="traffic-lights" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <p class="project-title">Language_of_love <span>—</span> React <span>—</span> Three.js</p>
+        <div class="top-actions">
+          <button class="icon-button" id="soundButton" aria-label="Toggle ambient sound">vol.</button>
+        </div>
+      </header>
+
+      <canvas id="loveCanvas" aria-label="Animated language artwork"></canvas>
+
+      <section class="stats" aria-label="Project statistics">
+        <article>
+          <span>sentences</span>
+          <strong id="sentenceCount">22,058</strong>
+          <small>/ 22,186</small>
+        </article>
+        <article>
+          <span>languages</span>
+          <strong id="languageCount">117</strong>
+          <small>/ 117</small>
+        </article>
+      </section>
+
+      <div class="legend" aria-label="Scene status">
+        <span><i class="dot bud"></i>bud</span>
+        <span><i class="dot stem"></i>stem</span>
+        <span><i class="dot bloom"></i>bloom</span>
+      </div>
+
+      <section class="caption">
+        <h1>pov: i wrote "i love you" 22,000 times...</h1>
+        <p>in 117 languages</p>
+      </section>
+
+      <section class="code-panel" aria-label="Language data sample">
+        <div class="code-tab">
+          <span class="code-icon">{ }</span>
+          <strong>languageData.json</strong>
+        </div>
+        <pre><button class="copy-button" id="copyButton" aria-label="Copy code">copy</button><code>{
+  <span class="comment">"love":</span> [
+    <span class="line">{"lang": "English", "text": "I love you"},</span>
+    <span class="line">{"lang": "French", "text": "Je t’aime"},</span>
+    <span class="line">{"lang": "Japanese", "text": "愛してる"},</span>
+    <span class="line">{"lang": "Italian", "text": "Ti amo"},</span>
+    <span class="line">{"lang": "Arabic", "text": "أحبك"},</span>
+  ]
+}</code></pre>
+      </section>
+
+      <button class="phase-switch" id="phaseSwitch" aria-label="Change animation phase">
+        <span class="phase-dot"></span>
+        <span id="phaseName">BOUQUET</span>
+      </button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
